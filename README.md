@@ -63,11 +63,11 @@ Only the `.example` templates in `secrets/` are committed. Secrets and config su
 2. Install Nix and apply (use `sudo -H` if needed):
    ```bash
    curl -fsSL https://install.determinate.systems/nix | sh -s -- install
-   nix flake check --impure ~/Repos/dotfiles
-   nix run nix-darwin/nix-darwin-26.05#darwin-rebuild -- switch --flake ~/Repos/dotfiles#vortex
+   nix flake check --impure ~/Repos/personal/dotfiles
+   nix run nix-darwin/nix-darwin-26.05#darwin-rebuild -- switch --flake ~/Repos/personal/dotfiles#vortex
    ```
 
-   On subsequent rebuilds, `darwin-rebuild switch --flake ~/Repos/dotfiles#vortex` works once nix-darwin is installed.
+   On subsequent rebuilds, `darwin-rebuild switch --flake ~/Repos/personal/dotfiles#vortex` works once nix-darwin is installed.
 
 ## Adding a config
 

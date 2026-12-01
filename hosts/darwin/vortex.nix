@@ -4,9 +4,9 @@
 {
   system.primaryUser = secrets.username;
   system.stateVersion = 7;
-  environment.darwinConfig = "/Users/${secrets.username}/Repos/dotfiles/hosts/darwin/vortex.nix";
+  environment.darwinConfig = "/Users/${secrets.username}/Repos/personal/dotfiles/hosts/darwin/vortex.nix";
 
-  host.dotfilesPath = "/Users/${secrets.username}/Repos/dotfiles";
+  host.dotfilesPath = "/Users/${secrets.username}/Repos/personal/dotfiles";
 
   modules.base.enable = true;
   modules.determinate.enable = true;
