@@ -16,6 +16,7 @@
     enable = true;
 
     brews = [
+        "duti"
         "node"
         "rsync"
         "screen"
@@ -34,6 +35,7 @@
         "microsoft-teams"
         "miniconda"
         "obsidian"
+        "wezterm"
         "windows-app"
         "zoom"
     ];
@@ -51,5 +53,11 @@
     ${builtins.concatStringsSep "\n" (map (a: "  echo \"    ${a}\"") secrets.calendar.delegateAccounts)}
     echo ""
   '';
-}
 
+  system.activationScripts.setDefaultTerminal.text = ''
+    if command -v duti &> /dev/null && [ -d "/Applications/WezTerm.app" ]; then
+      duti -s com.github.wez.wezterm public.shell-script all
+      duti -s com.github.wez.wezterm x-scheme-handler/ssh all
+    fi
+  '';
+}
