@@ -63,7 +63,7 @@ in
             };
 
             dock = {
-                autohide = true;
+                autohide = false;
                 tilesize = 64;
             };
 
@@ -85,7 +85,6 @@ in
             SoftwareUpdate.AutomaticallyInstallMacOSUpdates = true;
 
             CustomUserPreferences.NSGlobalDomain = {
-                AppleInterfaceStyle = "Dark";
                 "com.apple.swipescrolldirection" = false;
                 AppleShowAllExtensions = true;
                 NSGlassDiffusionSetting = 1;
@@ -106,16 +105,15 @@ in
                     NewWindowTarget = "PfLo";
                     NewWindowTargetPath = finderDownloadsPath;
                 };
+                "com.apple.DiskArbitration" = {
+                    DADisableNotification = true;
+                };
                 "com.googlecode.iterm2" = {
                     "PrefsCustomFolder" = "~/.config/iterm2";
                     "LoadPrefsFromCustomFolder" = 1;
                 };
                 "com.apple.desktopservices".DSDontWriteNetworkStores = true;
                 "com.apple.desktopservices".DSDontWriteUSBStores = true;
-                "digital.twisted.noTunes" = {
-                    "hideIcon" = 1;
-                    "replacement" = "/Applications/Spotify.app";
-                };
             };
         };
 

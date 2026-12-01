@@ -24,6 +24,7 @@
           ll = "eza -lah --group-directories-first --sort=name";
           ls = "eza";
           nix-rebuild = "sudo -H nix run nix-darwin/nix-darwin-26.05#darwin-rebuild -- switch --flake ~/Repos/dotfiles#vortex --impure";
+          obs = ''cd "/Users/skordas/Library/Mobile Documents/com~apple~CloudDocs/Obsidian/Development" && claude'';
           sudo = "sudo -E";
           tm = "tmux new-session -A -s dev";
           tree = "tree -C";

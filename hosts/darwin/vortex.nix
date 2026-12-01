@@ -16,19 +16,24 @@
     enable = true;
 
     brews = [
+        "node"
+        "rsync"
+        "screen"
+        "tree-sitter"
+        "tree-sitter-cli"
     ];
 
     casks = [
         "1password"
         "1password-cli"
         "adobe-creative-cloud"
-        "cursor"
-        "cursor-cli"
         "github"
         "grammarly-desktop"
+        "librewolf"
         "microsoft-office"
         "microsoft-teams"
         "miniconda"
+        "obsidian"
         "windows-app"
         "zoom"
     ];
