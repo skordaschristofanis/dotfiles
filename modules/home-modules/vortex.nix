@@ -6,7 +6,7 @@
     (import ./base.nix { inherit secrets host; })
     (import ./lib/link-configs.nix {
       inherit dotfilesPath;
-      configs = [ "nvim" ];
+      configs = [ "nvim" "wezterm" ];
     })
   ];
 

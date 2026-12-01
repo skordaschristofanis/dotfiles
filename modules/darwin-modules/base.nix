@@ -108,10 +108,6 @@ in
                 "com.apple.DiskArbitration" = {
                     DADisableNotification = true;
                 };
-                "com.googlecode.iterm2" = {
-                    "PrefsCustomFolder" = "~/.config/iterm2";
-                    "LoadPrefsFromCustomFolder" = 1;
-                };
                 "com.apple.desktopservices".DSDontWriteNetworkStores = true;
                 "com.apple.desktopservices".DSDontWriteUSBStores = true;
             };
